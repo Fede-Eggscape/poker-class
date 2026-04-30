@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Poker Classes – Texas Hold'em</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a class="nav-brand" href="#" data-page="home">
+        <span class="brand-suits">♠♣</span>
+        <span class="brand-name">Poker <span class="brand-sub">Classes</span></span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+
+        <!-- CLASES -->
+        <div class="nav-group">
+          <button class="nav-btn" data-section="clases">
+            Clases <span class="chevron">▾</span>
+          </button>
+          <div class="dropdown" id="dd-clases">
+            <div class="dd-label">Principiante</div>
+            <button class="dd-item" data-page="p1">Clase 1 – Fundamentos</button>
+            <button class="dd-item" data-page="p2">Clase 2 – Rondas y Movimientos</button>
+            <button class="dd-item" data-page="p3">Clase 3 – Estrategia y Probabilidades</button>
+            <button class="dd-item" data-page="p4">Clase 4 – Juego Post Flop</button>
+            <div class="dd-divider"></div>
+            <div class="dd-label">Intermedio</div>
+            <button class="dd-item" data-page="i1">Clase 1 – TAG, GTO y Pre-Flop</button>
+            <button class="dd-item" data-page="i2">Clase 2 – Sizing y Cold Call</button>
+          </div>
+        </div>
+
+        <!-- RANGOS -->
+        <div class="nav-group">
+          <button class="nav-btn" data-section="rangos">
+            Rangos de Juego <span class="chevron">▾</span>
+          </button>
+          <div class="dropdown" id="dd-rangos">
+            <button class="dd-item" data-page="preflop">Rangos Pre-Flop (Open Raise)</button>
+            <button class="dd-item" data-page="coldcall">Rangos de Cold Call</button>
+          </div>
+        </div>
+
+        <!-- PRACTICAR -->
+        <div class="nav-group">
+          <button class="nav-btn" data-page="practicar">Practicar</button>
+        </div>
+
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── MAIN CONTENT ── -->
+  <main id="app"></main>
+
+  <script src="js/ranges.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
